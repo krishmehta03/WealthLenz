@@ -1547,6 +1547,14 @@ def learn_cagr_xirr_absolute():
 def learn_mf_statement():
     return render_template('learn_mf_statement.html')
 
+@app.route('/learn/direct-vs-regular-mutual-funds')
+def learn_direct_vs_regular():
+    return render_template('learn_direct_vs_regular.html')
+
+@app.route('/learn/what-is-a-good-xirr-for-mutual-funds')
+def learn_good_xirr():
+    return render_template('learn_good_xirr.html')
+
 @app.after_request
 def add_storage_notice(response):
     """Adds the small browser-storage notice script to every HTML page."""

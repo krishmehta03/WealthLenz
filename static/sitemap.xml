@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://wealthlenz.in/learn</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -45,6 +45,18 @@
   <url>
     <loc>https://wealthlenz.in/learn/how-to-read-mutual-fund-statement</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wealthlenz.in/learn/direct-vs-regular-mutual-funds</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wealthlenz.in/learn/what-is-a-good-xirr-for-mutual-funds</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

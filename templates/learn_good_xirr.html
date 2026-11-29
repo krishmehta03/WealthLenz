@@ -1,0 +1,105 @@
+{% extends "learn_base.html" %}
+
+{% block title %}What Is a Good XIRR for Mutual Funds? | WealthLenz{% endblock %}
+{% block description %}There is no single good XIRR. Learn the four yardsticks to judge yours against: inflation, safe options, a benchmark on the same dates, and similar funds.{% endblock %}
+{% block path %}/learn/what-is-a-good-xirr-for-mutual-funds{% endblock %}
+{% block og_type %}article{% endblock %}
+
+{% block jsonld %}
+  <script type="application/ld+json">
+  {{ {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What Is a Good XIRR for Mutual Funds?",
+    "description": "There is no single good XIRR. Four yardsticks to judge a mutual fund's XIRR against: inflation, safe options, a benchmark on the same dates, and similar funds.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "mainEntityOfPage": "https://wealthlenz.in/learn/what-is-a-good-xirr-for-mutual-funds",
+    "author": {"@type": "Organization", "name": "WealthLenz", "url": "https://wealthlenz.in"},
+    "publisher": {"@type": "Organization", "name": "WealthLenz", "logo": {"@type": "ImageObject", "url": "https://wealthlenz.in/static/android-chrome-512x512.png"}}
+  } | tojson }}
+  </script>
+{% endblock %}
+
+{% block content %}
+<article>
+  <h1>What is a good XIRR for mutual funds?</h1>
+  <p class="meta">Updated 29 November 2026 &middot; 6 min read</p>
+
+  <div class="answer">
+    <p><strong>There is no single number that makes an XIRR good. An XIRR is good when it beats sensible yardsticks over the same period: inflation, a safe alternative such as a fixed deposit, the fund's benchmark measured on the same dates, and similar funds.</strong> It also needs a long enough holding period to mean anything, usually three years or more.</p>
+  </div>
+
+  <h2>Why a fixed target does not work</h2>
+  <p>It is tempting to ask for a number, such as "anything above 12% is good". But returns depend heavily on when you invested and what the market did in that stretch. The same fund can show a very different XIRR depending on the start date. A figure that was good in one period can be poor in another, and what counts as good also differs by fund type. An equity fund, a debt fund and a hybrid fund take different levels of risk, so they should not be judged against one number.</p>
+  <p>A more useful question is: <em>did my money earn more than it would have in reasonable alternatives, for the risk I took?</em> The four yardsticks below answer that.</p>
+
+  <h2>Yardstick 1: inflation</h2>
+  <p>Inflation reduces what your money can buy, so your return should at least cover it. To see what you actually gained, adjust for inflation:</p>
+  <p><code>Real return = (1 + XIRR) &divide; (1 + inflation) &minus; 1</code></p>
+  <p>For example, a 7% XIRR when inflation is 5% gives (1.07 &divide; 1.05) &minus; 1, which is about 1.9% in real terms. The headline 7% sounds comfortable, but your purchasing power grew by less than 2%.</p>
+
+  <h2>Yardstick 2: a safe alternative</h2>
+  <p>Compare your XIRR with what a low-risk option, such as a bank fixed deposit, paid over the same time. An equity fund can fall in value, so over the long term it should have earned more than a safe option to justify that risk. If your equity fund's XIRR is below a fixed deposit's return over several years, that is worth noticing.</p>
+
+  <h2>Yardstick 3: the benchmark, on the same dates</h2>
+  <p>Every fund names a benchmark index in its factsheet. The fair test is to ask what your money would have earned if the same amounts had gone into that index on the same dates as your own investments. This matters because a SIP buys at many different dates, so comparing your XIRR with the index's one-year or five-year return is not like-for-like.</p>
+  <p>You can do this in a spreadsheet:</p>
+  <ol>
+    <li>List the dates and amounts of your own investments, as negative numbers.</li>
+    <li>Look up the benchmark's total return index value on each of those dates.</li>
+    <li>Work out how many index units each amount would have bought, and add them up.</li>
+    <li>Multiply the total units by the index value today, and enter that as the final positive cash flow on today's date.</li>
+    <li>Run <code>=XIRR(values, dates)</code> and compare the result with your fund's XIRR.</li>
+  </ol>
+  <p>Use the total return version of the index where it is available, because it includes dividends, as a fund's returns do. We explain the XIRR formula itself in <a href="/learn/what-is-xirr">What is XIRR?</a></p>
+
+  <h2>Yardstick 4: similar funds</h2>
+  <p>Compare the fund with others in the same category over the same period, such as other large-cap funds. A fund with a good XIRR in a rising market can still lag its peers, and the reverse can also happen. Use the same plan type for the comparison, since <a href="/learn/direct-vs-regular-mutual-funds">direct and regular plans</a> have different costs.</p>
+
+  <h2>What to compare against, by fund type</h2>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>Fund type</th><th>Compare its XIRR with</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Equity fund</td><td>Its benchmark index on the same dates, similar equity funds, inflation and a safe option</td></tr>
+        <tr><td>Debt fund</td><td>Its benchmark, similar debt funds and bank deposit rates</td></tr>
+        <tr><td>Hybrid fund</td><td>Its blended benchmark and similar hybrid funds</td></tr>
+        <tr><td>An index fund</td><td>The index it tracks, expecting a small gap from costs</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>A worked example</h2>
+  <p>Suppose your equity fund SIP shows an XIRR of 13% after four years. Over the same dates, the same amounts invested in its benchmark would have given 11%, inflation averaged 5%, and a fixed deposit paid 7%.</p>
+  <ul>
+    <li><strong>Against the benchmark:</strong> 2 percentage points ahead.</li>
+    <li><strong>Against inflation:</strong> (1.13 &divide; 1.05) &minus; 1, about 7.6% in real terms.</li>
+    <li><strong>Against a fixed deposit:</strong> 6 percentage points ahead, which compensates for the extra risk.</li>
+  </ul>
+  <p>By these yardsticks, that is a good result. If the benchmark had returned 14% over the same dates, the same 13% would have lagged it even though 13% sounds high.</p>
+  <p class="note">These figures are an illustration for teaching, not real fund results or market expectations.</p>
+
+  <h2>Mistakes to avoid</h2>
+  <ul>
+    <li><strong>Judging a fund on a few months.</strong> XIRR on a holding under a year old can look huge or terrible. Wait for at least three years of data.</li>
+    <li><strong>Ignoring risk.</strong> A higher XIRR from a more volatile fund is not automatically better than a lower one from a steadier fund.</li>
+    <li><strong>Comparing different measures.</strong> Do not set your XIRR against someone else's CAGR or absolute return. See <a href="/learn/cagr-vs-xirr-vs-absolute-return">CAGR vs XIRR vs absolute return</a>.</li>
+    <li><strong>Forgetting tax and costs.</strong> An XIRR worked out from your statement is usually before tax on any gains.</li>
+    <li><strong>Chasing last year's winner.</strong> A top recent XIRR does not tell you what comes next.</li>
+  </ul>
+
+  <div class="cta">
+    <h3>See your own XIRR for every fund</h3>
+    <p>WealthLenz calculates XIRR from your actual purchase dates and compares your portfolio against a benchmark, for your mutual funds and stocks in one dashboard. Free for up to 10 stocks and 3 mutual funds.</p>
+    <a class="btn" href="/signup">Get started free</a>
+  </div>
+
+  <p class="note">This article is for general education only and is not investment advice. It describes how to assess returns, not which funds to buy. See our <a href="/disclaimer">Disclaimer</a>.</p>
+
+  <p><a href="/learn/what-is-xirr">Also read: What is XIRR? &rarr;</a><br>
+  <a href="/learn/direct-vs-regular-mutual-funds">Also read: Direct vs regular mutual funds &rarr;</a></p>
+</article>
+{% endblock %}
