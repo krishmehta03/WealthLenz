@@ -642,6 +642,7 @@
   </style>
   <!-- This page intentionally doesn't follow the signed-in app's saved
        dark/light theme — it's a public page and always renders light. -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile.css') }}?v=1">
 </head>
 
 <body>
@@ -875,6 +876,8 @@
       }
     })();
   </script>
+  <div class="m-cta" id="m-cta"><span class="m-cta__text">Track stocks &amp; mutual funds free</span><a
+      class="m-cta__btn" href="/signup">Get started</a></div>
 </body>
 
 </html>

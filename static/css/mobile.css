@@ -1,0 +1,90 @@
+/* WealthLenz mobile pass (phones, <=640px).
+   Loaded last on every page. Fixes: horizontal scroll, text under 16px,
+   tap targets under 44px, and adds the sticky bottom call-to-action. */
+
+/* sticky CTA is hidden everywhere except phones */
+.m-cta { display: none; }
+
+@media (max-width: 640px) {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { overflow-x: hidden; }
+  img, svg, video, canvas, iframe { max-width: 100%; }
+  pre, code { overflow-wrap: anywhere; }
+  pre { overflow-x: auto; }
+
+  /* ---------- 1. Horizontal scroll: grid/flex children may shrink ---------- */
+  .dashboard-details,
+  .dashboard-details > *,
+  .container > *, main > * { min-width: 0; }
+  .dashboard-details { grid-template-columns: minmax(0, 1fr) !important; }
+  .table-wrapper, .table-container, .table-responsive, [id$="table-scroll"], [class*="table-wrap"] {
+    max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+
+  /* ---------- 2. Text: nothing under 16px ---------- */
+  :is(p, li, label, small, em, strong, td, th, code, footer, footer p, h4,
+  span, div, a, button, summary, select, input, textarea, .note,
+  .badge, [class*="badge"], [class*="-label"], [class*="-sub"], [class*="hint"],
+  [class*="legend"], [class*="subtitle"], [class*="tooltip"]):not(.title, .lede, .modal-close,
+  .mf-drawer-close, .plan-card, .plan-name, .plan-price, .mc-total, .mc-delta-value, .value, strong[id^="sell-"]) {
+    font-size: max(16px, 1em) !important;
+  }
+  .summary-card h3, .card > h3 { font-size: 16px !important; }
+  #stocks-table thead th, #mfs-table thead th, #signals-table thead th, #realized-table thead th,
+  .table-container table thead th, table thead th, table th, table td { font-size: 16px !important; }
+  input, select, textarea { font-size: 16px !important; } /* also stops iOS zoom-on-focus */
+
+  /* ---------- 3. Tap targets: at least 44x44 ---------- */
+  button, .btn, select, summary, [role="button"],
+  input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]) {
+    min-height: 44px;
+  }
+  .btn, button { padding-top: 10px; padding-bottom: 10px; }
+  nav a, header a, footer a, .nav a, .logo, .brand-logo-link, .auth-logo,
+  .back-link, .auth-back-link, .auth-forgot-link, .auth-bottom-link a,
+  .footer-item a, .email-link, .nav-login, a.nav, .mf-fund-link, .copy-btn,
+  .legal-links a, .list-header a, .article-list a.title {
+    display: inline-flex; align-items: center; min-height: 44px; min-width: 44px;
+  }
+  footer a { margin: 0 .35rem; padding: 0 .35rem; }
+  .logo, .brand-logo-link, .auth-logo { display: flex; }
+  .tab-btn { min-height: 44px; }
+  .perf-toggle button, [id^="perf-btn-"], [id^="contrib-btn-"], [id^="perf-mode-btn-"],
+  #contrib-sort-btn, #btn-mode-toggle, #user-dropdown-trigger { min-height: 44px; min-width: 44px; }
+  .modal-close, .mf-drawer-close, .auth-password-toggle, .copy-btn {
+    min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+  }
+  input[type="checkbox"], input[type="radio"] { width: 24px !important; height: 24px !important; flex: none; margin: 10px; }
+  label, .checkbox-label { min-height: 44px; }
+  label:has(> input[type="checkbox"]), label:has(> input[type="radio"]), .checkbox-label {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .mf-fund-link, .account-back-link, a[href="#alerts-container"] { min-height: 44px; }
+  .account-back-link, .alerts-link { display: inline-flex; align-items: center; }
+  button, .btn { min-width: 44px; }
+  #alerts-container a, #alerts-container button { min-height: 44px; display: inline-flex; align-items: center; }
+
+  /* ---------- 4. Sticky bottom CTA (landing + guides only) ---------- */
+  .m-cta {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 9000;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(10, 15, 30, .96); border-top: 1px solid rgba(255,255,255,.12);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    transform: translateY(0); transition: transform .2s;
+  }
+  .m-cta__text { color: #f1f5f9; font-size: 16px; line-height: 1.3; font-weight: 600; min-width: 0; }
+  .m-cta__btn {
+    flex: none; display: inline-flex; align-items: center; justify-content: center;
+    min-height: 44px; padding: 0 20px; border-radius: 10px; text-decoration: none;
+    font-size: 16px; font-weight: 700; color: #04140f; background: linear-gradient(135deg, #10b981, #059669);
+  }
+  body:has(.m-cta) { padding-bottom: 76px; }
+  /* storage notice sits above the CTA and stays compact */
+  body:has(.m-cta) #wl-notice { bottom: 76px !important; }
+  #wl-notice { left: 8px !important; right: 8px !important; bottom: 8px !important; padding: 10px 12px !important; gap: 8px !important; font-size: 16px !important; line-height: 1.4 !important; }
+  #wl-notice { flex-wrap: nowrap !important; }
+  #wl-notice p { flex: 1 1 auto !important; font-size: 16px !important; }
+  #wl-notice a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; }
+  #wl-notice button { min-height: 44px; min-width: 44px; font-size: 16px !important; width: auto; flex: none; padding: 0 16px !important; }
+}

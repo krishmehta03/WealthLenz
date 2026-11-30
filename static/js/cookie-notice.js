@@ -24,10 +24,12 @@
   box.id = 'wl-notice';
   box.setAttribute('role', 'region');
   box.setAttribute('aria-label', 'Browser storage notice');
-  box.innerHTML =
-    '<p>WealthLenz uses essential browser storage to keep you signed in and remember your display settings. ' +
+  var small = window.matchMedia && window.matchMedia('(max-width: 640px)').matches;
+  box.innerHTML = (small
+    ? '<p>Essential browser storage only. No ad tracking. <a href="/privacy#cookies">Learn more</a></p>'
+    : '<p>WealthLenz uses essential browser storage to keep you signed in and remember your display settings. ' +
     'We do not use advertising or third-party tracking cookies. ' +
-    '<a href="/privacy#cookies">Learn more</a></p>' +
+    '<a href="/privacy#cookies">Learn more</a></p>') +
     '<button type="button">Got it</button>';
   box.querySelector('button').addEventListener('click', function () {
     try { localStorage.setItem(KEY, '1'); } catch (e) { }
