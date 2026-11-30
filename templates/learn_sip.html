@@ -1,0 +1,99 @@
+{% extends "learn_base.html" %}
+
+{% block title %}What Is a SIP and How Does It Work? | WealthLenz{% endblock %}
+{% block description %}A SIP invests a fixed amount in a mutual fund at regular dates. See a worked example, SIP vs lump sum, and how to measure a SIP's return with XIRR.{% endblock %}
+{% block path %}/learn/what-is-a-sip{% endblock %}
+{% block og_type %}article{% endblock %}
+
+{% block jsonld %}
+  <script type="application/ld+json">
+  {{ {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What is a SIP? How it works, and how to judge it",
+    "description": "A SIP invests a fixed amount in a mutual fund at regular dates. A worked example, SIP vs lump sum, and how to judge a SIP's return with XIRR.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "mainEntityOfPage": "https://wealthlenz.in/learn/what-is-a-sip",
+    "author": {"@type": "Organization", "name": "WealthLenz", "url": "https://wealthlenz.in"},
+    "publisher": {"@type": "Organization", "name": "WealthLenz", "logo": {"@type": "ImageObject", "url": "https://wealthlenz.in/static/android-chrome-512x512.png"}}
+  } | tojson }}
+  </script>
+{% endblock %}
+
+{% block content %}
+<article>
+  <h1>What is a SIP? How it works, and how to judge it</h1>
+  <p class="meta">Updated 30 November 2026 &middot; 6 min read</p>
+
+  <div class="answer">
+    <p><strong>A SIP (systematic investment plan) is a way of investing a fixed amount in a mutual fund at regular intervals, usually every month.</strong> It is not a type of fund. It is a method of buying: each instalment purchases units at that day's NAV, so you buy fewer units when the price is high and more when it is low.</p>
+  </div>
+
+  <h2>How a SIP works</h2>
+  <p>You pick a fund, an amount and a date. On each date the amount is debited from your bank account and used to buy units of the fund at the NAV (net asset value) of that day. Over time you build up a number of units, and the value of your holding is units multiplied by the current NAV.</p>
+  <p>Minimum amounts, available frequencies and dates differ between fund houses, so check the fund's own details. You can usually pause or stop a SIP, and units you have already bought stay with you.</p>
+
+  <h2>A worked example</h2>
+  <p>Say you invest &#8377;5,000 a month for four months, and the NAV on the four dates is &#8377;50, &#8377;40, &#8377;50 and &#8377;62.50.</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Month</th><th>Amount</th><th>NAV</th><th>Units bought</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>&#8377;5,000</td><td>&#8377;50.00</td><td>100</td></tr>
+        <tr><td>2</td><td>&#8377;5,000</td><td>&#8377;40.00</td><td>125</td></tr>
+        <tr><td>3</td><td>&#8377;5,000</td><td>&#8377;50.00</td><td>100</td></tr>
+        <tr><td>4</td><td>&#8377;5,000</td><td>&#8377;62.50</td><td>80</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>You invested &#8377;20,000 and own 405 units, so your average cost is about &#8377;49.38 per unit. The simple average of the four NAVs is &#8377;50.63. Your cost per unit came out lower because the &#8377;40 month bought more units. This effect is often called rupee cost averaging.</p>
+  <p class="note">These figures are an illustration for teaching, not a real fund or a forecast.</p>
+
+  <h2>What a SIP does and does not do</h2>
+  <ul>
+    <li><strong>It builds a habit.</strong> Investing on a schedule removes the need to guess the right day.</li>
+    <li><strong>It spreads your purchase dates.</strong> This reduces the chance that all your money went in at a peak.</li>
+    <li><strong>It does not guarantee a profit.</strong> If the fund's NAV keeps falling, a SIP keeps buying into the fall. The fund you choose still decides the outcome.</li>
+    <li><strong>It does not beat a lump sum every time.</strong> If the market rises steadily, money invested earlier usually does better than money invested in instalments.</li>
+  </ul>
+
+  <h2>SIP vs lump sum</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th></th><th>SIP</th><th>Lump sum</th></tr></thead>
+      <tbody>
+        <tr><td>How you invest</td><td>Fixed amount at regular dates</td><td>One amount, once</td></tr>
+        <tr><td>Fits when</td><td>You invest from your monthly income</td><td>You already have a large amount</td></tr>
+        <tr><td>Purchase dates</td><td>Many</td><td>One</td></tr>
+        <tr><td>Main risk</td><td>Slower to put money to work</td><td>Buying just before a fall</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How to judge a SIP's return</h2>
+  <p>Because every instalment is made on a different date, you cannot simply compare the total gain with the total invested, and an annual figure such as CAGR does not fit either. XIRR was designed for this: it gives the yearly rate that explains all your dated instalments and today's value. We explain it in <a href="/learn/what-is-xirr">What is XIRR?</a>, and the differences between the measures in <a href="/learn/cagr-vs-xirr-vs-absolute-return">CAGR vs XIRR vs absolute return</a>. To decide whether your XIRR is good, see <a href="/learn/what-is-a-good-xirr-for-mutual-funds">What is a good XIRR for mutual funds?</a></p>
+
+  <h2>How SIPs show up in your statement and taxes</h2>
+  <p>Each instalment appears as a separate purchase, with its own date, NAV and units, so a SIP of 36 months is 36 purchases. Each one has its own holding period, which matters when you sell. For equity funds the long-term and short-term line is drawn by holding period, and the tax rates and limits can change, so check the current rules or ask a tax professional. Our guide to <a href="/learn/how-to-read-mutual-fund-statement">reading your mutual fund statement</a> shows what these lines look like.</p>
+
+  <h2>Mistakes to avoid</h2>
+  <ul>
+    <li><strong>Stopping when the market falls.</strong> Instalments in a low market buy more units. Stopping then removes the effect that a SIP is meant to give.</li>
+    <li><strong>Judging it in a few months.</strong> A short XIRR can look extreme in either direction. Look at several years.</li>
+    <li><strong>Starting many SIPs without tracking them.</strong> Several small SIPs can overlap and leave you with the same holdings several times.</li>
+    <li><strong>Choosing a regular plan by accident.</strong> The plan type changes your costs every month. See <a href="/learn/direct-vs-regular-mutual-funds">direct vs regular plans</a>.</li>
+  </ul>
+
+  <div class="cta">
+    <h3>Track every SIP in one place</h3>
+    <p>WealthLenz calculates XIRR from the actual dates of your instalments and compares your portfolio with a benchmark, for your mutual funds and stocks together. Free for up to 10 stocks and 3 mutual funds.</p>
+    <a class="btn" href="/signup">Get started free</a>
+  </div>
+
+  <p class="note">This article is for general education only and is not investment advice. It explains how SIPs work, not which funds to buy. See our <a href="/disclaimer">Disclaimer</a>.</p>
+
+  <p><a href="/learn/what-is-xirr">Also read: What is XIRR? &rarr;</a><br>
+  <a href="/learn/track-mutual-funds-and-stocks-together">Also read: How to track mutual funds and stocks together &rarr;</a></p>
+</article>
+{% endblock %}

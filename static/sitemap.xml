@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://wealthlenz.in/learn</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,18 @@
   <url>
     <loc>https://wealthlenz.in/learn/what-is-a-good-xirr-for-mutual-funds</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wealthlenz.in/learn/what-is-a-sip</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wealthlenz.in/learn/large-cap-mid-cap-small-cap</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

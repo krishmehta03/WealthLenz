@@ -1564,6 +1564,14 @@ def learn_direct_vs_regular():
 def learn_good_xirr():
     return render_template('learn_good_xirr.html')
 
+@app.route('/learn/what-is-a-sip')
+def learn_sip():
+    return render_template('learn_sip.html')
+
+@app.route('/learn/large-cap-mid-cap-small-cap')
+def learn_market_cap():
+    return render_template('learn_market_cap.html')
+
 @app.after_request
 def add_storage_notice(response):
     """Adds the small browser-storage notice script to every HTML page."""

@@ -1,0 +1,105 @@
+{% extends "learn_base.html" %}
+
+{% block title %}Large Cap, Mid Cap, Small Cap: What They Mean | WealthLenz{% endblock %}
+{% block description %}In India, large caps are the top 100 companies by market cap, mid caps rank 101-250, small caps 251 onward. Learn how AMFI sets and updates the lists.{% endblock %}
+{% block path %}/learn/large-cap-mid-cap-small-cap{% endblock %}
+{% block og_type %}article{% endblock %}
+
+{% block jsonld %}
+  <script type="application/ld+json">
+  {{ {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Large cap, mid cap and small cap: what the labels mean",
+    "description": "In India, large caps are the top 100 companies by market cap, mid caps rank 101 to 250 and small caps 251 onwards. How AMFI sets and updates the lists.",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "mainEntityOfPage": "https://wealthlenz.in/learn/large-cap-mid-cap-small-cap",
+    "author": {"@type": "Organization", "name": "WealthLenz", "url": "https://wealthlenz.in"},
+    "publisher": {"@type": "Organization", "name": "WealthLenz", "logo": {"@type": "ImageObject", "url": "https://wealthlenz.in/static/android-chrome-512x512.png"}}
+  } | tojson }}
+  </script>
+{% endblock %}
+
+{% block content %}
+<article>
+  <h1>Large cap, mid cap and small cap: what the labels mean</h1>
+  <p class="meta">Updated 30 November 2026 &middot; 6 min read</p>
+
+  <div class="answer">
+    <p><strong>In India, the labels come from a company's rank by market capitalisation: the 100 largest listed companies are large caps, those ranked 101 to 250 are mid caps, and everything from 251 onwards is a small cap.</strong> The rankings are published by AMFI and refreshed every six months, so a company can move from one group to another.</p>
+  </div>
+
+  <h2>What market capitalisation is</h2>
+  <p>Market capitalisation is the share price multiplied by the number of shares the company has issued. It is the market's current value of the whole company, not a measure of profit or quality. A company with a high share price is not automatically a large cap, because what counts is the total value.</p>
+
+  <h2>The three groups</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Group</th><th>Rank by market cap</th><th>Usually</th></tr></thead>
+      <tbody>
+        <tr><td>Large cap</td><td>1st to 100th</td><td>Established, widely held companies</td></tr>
+        <tr><td>Mid cap</td><td>101st to 250th</td><td>Companies in a growth stage, less covered than large caps</td></tr>
+        <tr><td>Small cap</td><td>251st onwards</td><td>Smaller companies, often with fewer buyers and sellers in the market</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The &quot;usually&quot; column is a general pattern, not a rule. Smaller companies tend to see bigger price swings and can be harder to buy or sell in size, but each company is different.</p>
+
+  <h2>Who decides, and how often</h2>
+  <p>SEBI set the rank bands, and AMFI publishes the list of which companies fall in each one. The list is based on average market capitalisation over six months and is updated twice a year, usually in January and July. Funds are then given a short window to adjust their portfolios. So a stock that was a mid cap last year can be a large cap today, and the reverse.</p>
+
+  <h2>What this means for mutual funds</h2>
+  <p>SEBI's fund categories set minimum amounts that each type of equity fund must hold. At the time of writing, these are the main ones:</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Fund category</th><th>Minimum it must hold</th></tr></thead>
+      <tbody>
+        <tr><td>Large cap</td><td>80% in large caps</td></tr>
+        <tr><td>Mid cap</td><td>65% in mid caps</td></tr>
+        <tr><td>Small cap</td><td>65% in small caps</td></tr>
+        <tr><td>Large &amp; mid cap</td><td>35% in large caps and 35% in mid caps</td></tr>
+        <tr><td>Multi cap</td><td>75% in equity, with at least 25% each in large, mid and small caps</td></tr>
+        <tr><td>Flexi cap</td><td>65% in equity, spread across the three as the fund manager chooses</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Check the fund's scheme document for the current rule, since SEBI can change these limits.</p>
+  <p>The practical point: a fund's name tells you the least it must hold in a group, not everything it owns. Look at the actual holdings in its factsheet.</p>
+
+  <h2>Why it matters for your own portfolio</h2>
+  <ul>
+    <li><strong>You may own more of one group than you think.</strong> A few mid cap funds plus direct mid cap stocks can add up to a heavy tilt.</li>
+    <li><strong>Different groups can move differently.</strong> Over a given period, large, mid and small caps can lead or lag each other, and the order changes.</li>
+    <li><strong>Comparing returns needs the right yardstick.</strong> A small cap fund should be compared with a small cap benchmark, not a large cap index. See <a href="/learn/what-is-a-good-xirr-for-mutual-funds">What is a good XIRR for mutual funds?</a></li>
+  </ul>
+
+  <h2>How to check your own mix</h2>
+  <ol>
+    <li>List your stocks and the stocks inside your equity funds, using each fund's factsheet.</li>
+    <li>Look up each company's group in the latest AMFI list.</li>
+    <li>Add up the value in each group and divide by your total equity value.</li>
+    <li>Compare the result with what you meant to hold, and check it again after each January and July update.</li>
+  </ol>
+  <p>Doing this by hand across stocks and funds takes time, which is why many people <a href="/learn/track-mutual-funds-and-stocks-together">track their stocks and mutual funds together</a> in one place.</p>
+
+  <h2>Mistakes to avoid</h2>
+  <ul>
+    <li><strong>Treating the labels as a quality score.</strong> A large cap can fall and a small cap can do well. The label only describes size.</li>
+    <li><strong>Assuming the groups never change.</strong> Rankings are refreshed twice a year.</li>
+    <li><strong>Judging by one year.</strong> Which group leads changes from period to period, so a short window can mislead.</li>
+    <li><strong>Ignoring overlap.</strong> Two funds in the same category can hold many of the same companies.</li>
+  </ul>
+
+  <div class="cta">
+    <h3>See your whole portfolio in one place</h3>
+    <p>WealthLenz shows your stocks and mutual funds together, with live gains and losses, XIRR and sector allocation. Free for up to 10 stocks and 3 mutual funds.</p>
+    <a class="btn" href="/signup">Get started free</a>
+  </div>
+
+  <p class="note">This article is for general education only and is not investment advice. It explains the categories, not which to buy. See our <a href="/disclaimer">Disclaimer</a>.</p>
+
+  <p><a href="/learn/track-mutual-funds-and-stocks-together">Also read: How to track mutual funds and stocks together &rarr;</a><br>
+  <a href="/learn/direct-vs-regular-mutual-funds">Also read: Direct vs regular mutual funds &rarr;</a></p>
+</article>
+{% endblock %}
