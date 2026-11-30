@@ -355,6 +355,15 @@ def load_config(user_id=None):
             data["widgets"]["risk_alerts"] = True
             with open(path, 'w', encoding='utf-8') as f:
                 json.dump(data, f, indent=2)
+
+        # One-time: switch all five dashboard widgets on (users no longer have to tick them by hand).
+        # After this, any widget the user switches off stays off.
+        if not data["widgets"].get("widgets_v2"):
+            for _k in ("sector_allocation", "asset_allocation", "top_performers", "top_underperformers", "risk_alerts"):
+                data["widgets"][_k] = True
+            data["widgets"]["widgets_v2"] = True
+            with open(path, 'w', encoding='utf-8') as f:
+                json.dump(data, f, indent=2)
         
         # Ensure display_columns exists with sensible defaults (same pattern as widgets above)
         if "display_columns" not in data:

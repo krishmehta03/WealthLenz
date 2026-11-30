@@ -272,6 +272,11 @@ async function fetchConfig() {
   try {
     const res = await authorizedFetch('/api/config');
     appConfig = await res.json();
+    // All dashboard widgets are ON unless the user switches one off.
+    appConfig.widgets = appConfig.widgets || {};
+    ['sector_allocation', 'asset_allocation', 'top_performers', 'top_underperformers', 'risk_alerts'].forEach(function (k) {
+      if (appConfig.widgets[k] === undefined) appConfig.widgets[k] = true;
+    });
     applyTheme(appConfig.theme || 'emerald');
     applyThemeMode(appConfig.theme_mode || 'dark');
     loadSettingsIntoForm();
@@ -3541,7 +3546,8 @@ async function saveCustomSettings(e) {
       top_underperformers: document.getElementById("widget-check-underperformers").checked,
       risk_alerts: document.getElementById("widget-check-alerts").checked,
       portfolio_signals: true,
-      dividend_yield: true
+      dividend_yield: true,
+      widgets_v2: true
     },
     custom_alerts: {
       high_concentration_pct: parseInt(document.getElementById("settings-alert-concentration").value),
